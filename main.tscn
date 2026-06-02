@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bdiw4na4vp3sd"]
+
+[sub_resource type="TileSet" id="TileSet_7dm0k"]
+
+[node name="Main" type="Node2D" unique_id=1881227287]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1850356437]
+offset_left = -588.0
+offset_top = -334.0
+offset_right = 589.0
+offset_bottom = 330.0
+color = Color(0, 1, 0, 1)
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1915855667]
+tile_set = SubResource("TileSet_7dm0k")
+format = 2
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1833554885]
+
+[node name="LeftSpawn" type="Marker2D" parent="." unique_id=372998456]
+position = Vector2(-500, 1)
+
+[node name="RightSpawn" type="Marker2D" parent="." unique_id=1255028740]
+position = Vector2(500, 1)
